@@ -1,13 +1,15 @@
-﻿using System.Configuration;
-using System.Data;
+﻿using GISSpatialChecker.Views;
 using System.Windows;
 
-namespace GISSpatialChecker;
-
-/// <summary>
-/// Interaction logic for App.xaml
-/// </summary>
-public partial class App : Application
+namespace GISSpatialChecker
 {
+    public partial class App : Application
+    {
+        protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+            var window = new MainWindow();
+            window.Show();
+        }
+    }
 }
-
